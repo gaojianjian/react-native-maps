@@ -1,7 +1,7 @@
 {
   "name": "react-native-maps",
-  "description": "Qince React Native Map（Google / Apple / Baidu）",
-  "version": "1.29.0",
+  "description": "React Native Map（Google / Apple / Baidu）",
+  "version": "0.0.1",
   "license": "MIT",
   "main": "src/index.ts",
   "react-native": "src/index",

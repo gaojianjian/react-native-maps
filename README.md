@@ -1,4 +1,4 @@
-# react-native-maps（勤策本地包）
+# react-native-maps
 
 基于官方 [react-native-maps](https://github.com/react-native-maps/react-native-maps)，在**同一套 `MapView` / 覆盖物 API** 上增加百度地图 Provider，满足国内百度 + 出海 Google / Apple 的双轨需求。
 
