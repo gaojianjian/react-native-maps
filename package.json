@@ -1,0 +1,56 @@
+{
+  "name": "react-native-maps",
+  "description": "Qince React Native Map（Google / Apple / Baidu）",
+  "version": "1.29.0",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "react-native": "src/index",
+  "source": "src/index",
+  "files": [
+    "src",
+    "android",
+    "ios",
+    "react-native-maps.podspec",
+    "react-native.config.js",
+    "README.md",
+    "!android/build",
+    "!ios/build"
+  ],
+  "keywords": [
+    "react-native",
+    "map",
+    "mapview",
+    "google-maps",
+    "baidu"
+  ],
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "dependencies": {
+    "@types/geojson": "^7946.0.13"
+  },
+  "codegenConfig": {
+    "name": "RNMapsSpecs",
+    "type": "all",
+    "jsSrcsDir": "./src/specs",
+    "outputDir": {
+      "ios": "ios/generated",
+      "android": "android/src/main"
+    },
+    "includesGeneratedCode": true,
+    "android": {
+      "javaPackageName": "com.rnmaps.fabric"
+    },
+    "ios": {
+      "componentProvider": {
+        "RNMapsGoogleMapView": "RNMapsGoogleMapView",
+        "RNMapsGooglePolygon": "RNMapsGooglePolygonView",
+        "RNMapsGoogleMarker": "RNMapsGoogleMarkerView",
+        "RNMapsMapView": "RNMapsMapView",
+        "RNMapsMarker": "RNMapsMarkerView",
+        "RNMapsPolygon": "RNMapsPolygonView"
+      }
+    }
+  }
+}
